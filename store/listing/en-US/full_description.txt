@@ -1,0 +1,39 @@
+Echo is an AI assistant that lives on your phone. After a one-time download, it works completely offline: no account, no cloud, no subscription. What you type never leaves your device.
+
+PRIVATE BY DESIGN
+• Your chats are stored only on your phone.
+• No sign-up, no tracking, no ads.
+• Temporary chats leave nothing behind when you close them.
+
+WORKS OFFLINE
+• Download a model once over Wi-Fi, then use Echo anywhere, even in airplane mode.
+• Downloads carry on in the background and pick up where they left off.
+
+ASK ANYTHING
+• Write emails, explain ideas, plan trips, brainstorm gifts, cook with what you have.
+• See Echo's thinking when you want to, or keep it out of the way.
+• Maths is checked with a built-in calculator, step by step.
+
+TALK INSTEAD OF TYPING
+• Speak your question, check the text, then send.
+
+REMEMBERS WHAT MATTERS
+• Echo can remember things you tell it, like your preferences or plans, and use them later.
+• You can see, edit or delete every memory.
+• Rate replies with 👍 or 👎 and Echo learns how you like your answers.
+
+KEEPS GOING IN THE BACKGROUND
+• Leave the app while Echo is writing and it keeps working.
+• A live notification shows when it's thinking, writing and ready. Tap it to jump back to your chat.
+
+CHOOSE YOUR MODEL
+• Quick: fast and light, for any phone.
+• Balanced: the best mix of speed and quality for most phones.
+• Smart: the most capable, for phones with more memory.
+Echo recommends the right one for your phone.
+
+GOOD TO KNOW
+• Echo runs on your phone's own hardware, so replies take a little longer than cloud apps, and very long tasks warm the phone up.
+• Models take 0.5–3 GB of storage.
+• Needs a 64-bit Android phone. 6 GB of RAM or more is recommended for the larger models.
+• Like any AI, Echo can make mistakes. Check important answers.

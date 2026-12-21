@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Used from Dart by name, so the resource shrinker must keep them. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_echo,@drawable/ic_np_thinking,@drawable/ic_np_writing,@drawable/ic_np_ready,@drawable/ic_large_echo" />

@@ -1,0 +1,72 @@
+name: local_ai
+description: A private, general-purpose AI assistant that runs entirely on the phone.
+publish_to: none
+version: 0.15.6+28
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Material widgets live in their own package since Flutter 3.50.
+  material_ui: ^1.13.0
+  # iOS controls (switch, slider) and SF-Symbols-style icons for the glass UI.
+  cupertino_ui: ^1.1.8
+  cupertino_icons: ^1.0.9
+  # On-device inference: llama.cpp (GGUF) for Android and iOS. The build hook
+  # downloads prebuilt native runtimes, so no C++ toolchain is needed.
+  llamadart: ^0.26.1
+  # Links the llama.cpp XCFramework (with its privacy manifest) on iOS.
+  # Must share llamadart's MAJOR.MINOR.
+  llamadart_llama_cpp_flutter: ^0.26.1
+  path_provider: ^2.1.6
+  shared_preferences: ^2.5.6
+  device_info_plus: ^13.3.0
+  flutter_markdown_plus: ^1.0.12
+  speech_to_text: ^7.5.0
+  record: ^7.2.0
+  battery_plus: ^7.1.2
+  background_downloader: ^9.7.1
+  flutter_local_notifications: ^23.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    # Phosphor icons (MIT). Bundled as fonts: the phosphor_flutter package
+    # doesn't build on Flutter 3.50.
+    - family: PhosphorRegular
+      fonts:
+        - asset: assets/fonts/phosphor/Phosphor.ttf
+    - family: PhosphorBold
+      fonts:
+        - asset: assets/fonts/phosphor/Phosphor-Bold.ttf
+    - family: PhosphorFill
+      fonts:
+        - asset: assets/fonts/phosphor/Phosphor-Fill.ttf
+    # Inter by Rasmus Andersson, SIL Open Font License 1.1
+    # (assets/fonts/Inter-LICENSE.txt). Bundled, not fetched at runtime:
+    # the app must look right offline.
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+
+hooks:
+  user_defines:
+    llamadart:
+      # Ship only llama.cpp. LiteRT-LM (.litertlm) and image generation would
+      # add tens of MB to the app for formats the catalog doesn't use yet.
+      llamadart_native_runtimes: [llama_cpp]
